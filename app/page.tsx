@@ -23,7 +23,13 @@ export default function Home() {
 
   return (
     <main className="container mx-auto px-4 py-8">
-      <h1 className="text-3xl font-bold mb-8">ImageKit ReelsPro</h1>
+      {/* Hero Header */}
+      <div className="bg-gradient-to-r from-purple-600 via-pink-500 to-orange-400 p-6 rounded-2xl shadow-lg text-white mb-8">
+        <h1 className="text-4xl font-extrabold tracking-tight">🎬 ImageKit ReelsPro</h1>
+        <p className="text-lg opacity-90 mt-1">Discover and share creative short videos</p>
+      </div>
+
+      {/* Video Feed */}
       <VideoFeed videos={videos} />
     </main>
   );
